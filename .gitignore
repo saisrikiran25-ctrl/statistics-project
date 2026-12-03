@@ -1,0 +1,9 @@
+node_modules/
+dist/
+public/pyodide/
+screenshots/
+__pycache__/
+.claude/
+/NFHS5_Illustrated_Report.pdf
+*.log
+.env*
